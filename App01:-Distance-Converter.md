@@ -46,7 +46,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/distanceConverterValid.PNG)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This shows a user entering an invalid number (a negative number and a number containing letters and symbols)
