@@ -67,29 +67,34 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 *This screen shot needs replacing by the students own unit testing*
 
-### Valid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
 ### Valid Black Box For Kilometers
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Kilometers to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Kilometers to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Kilometers to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Kilometers to Centimeters| metres = 3218.69 | 2.0 |  | |
-| 05 | Kilometers to Milimeters| metres = 2.0 | 6.56168 |  | |
-| 06| Feet to Kilometers | miles = 2.0 | 10560 |  | |
-| 07 |Miles to Kilometers  | feet = 10560 | 2.0 |  | |
-| 08 |Metres to Kilometers  | metres = 2.0 | 3218.69 |  | |
-| 09 |Centimeters to Kilometers | metres = 3218.69 | 2.0 |  | |
-| 10 |Milimeters to Kilometers | metres = 2.0 | 6.56168 |  | |
+| 01 | Kilometers to Feet | Kilometers = 1 | 3280.83|3280.83  | ok|
+| 02 | Kilometers to Miles | Kilometers = 1  | 0.62 | 0.62 |ok |
+| 03 | Kilometers to Metres | Kilometers = 1 |1000 | 1000 | ok|
+| 04 | Kilometers to Centimeters| Kilometers = 1 | 100000 | 100000 | ok|
+| 05 | Kilometers to Milimeters| Kilometers = 1 | 1000000 | 1000000 |ok |
+| 06| Feet to Kilometers | feet = 100 | 0.03 | 0.03 | ok|
+| 07 |Miles to Kilometers  | Miles = 100 | 160.93 | 160.94 | ok|
+| 08 |Metres to Kilometers  | Metres = 100 | 0.10 | 0.10 |ok |
+| 09 |Centimeters to Kilometers | Centimeters = 1000 | 0.01 |0.01  | ok|
+| 10 |Milimeters to Kilometers | Milimeters = 10000 | 0.01 |  |ok |
+
+### Valid Black Box For Kilometers
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Kilometers to Feet | Kilometers = 1 | 3280.83|3280.83  | ok|
+| 02 | Kilometers to Miles | Kilometers = 1  | 0.62 | 0.62 |ok |
+| 03 | Kilometers to Metres | Kilometers = 1 |1000 | 1000 | ok|
+| 04 | Kilometers to Centimeters| Kilometers = 1 | 100000 | 100000 | ok|
+| 05 | Kilometers to Milimeters| Kilometers = 1 | 1000000 | 1000000 |ok |
+| 06| Feet to Kilometers | feet = 100 | 0.03 | 0.03 | ok|
+| 07 |Miles to Kilometers  | Miles = 100 | 160.93 | 160.94 | ok|
+| 08 |Metres to Kilometers  | Metres = 100 | 0.10 | 0.10 |ok |
+| 09 |Centimeters to Kilometers | Centimeters = 1000 | 0.01 |0.01  | ok|
+| 10 |Milimeters to Kilometers | Milimeters = 10000 | 0.01 | 0.01 |ok |
 
 
 
