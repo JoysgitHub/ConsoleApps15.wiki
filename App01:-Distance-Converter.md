@@ -169,8 +169,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Add more distance units to make it more useful.
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. Add a graphical user interface to make it more user friendly.
+3. Allow the user to decide if they want to how many digits they want after the decimal point, to improve accuracy.
+4. Allow the user to return to the main menu after the user exits the app.
+5. Allow users to enter powers of number to calculate large numbers, to improve usability 
 
