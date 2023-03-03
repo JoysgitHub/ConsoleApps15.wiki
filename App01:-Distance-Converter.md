@@ -128,17 +128,30 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box For Centimeters
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Centimeters to Feet | Kilometers = 1 | 3280.83|3280.83  | ok|
-| 02 | Centimeters to Miles | Kilometers = 1  | 0.62 | 0.62 |ok |
-| 03 | Centimeters to Metres | Kilometers = 1 |1000 | 1000 | ok|
-| 04 |  Centimeters to Centimeters| Kilometers = 1 | 100000 | 100000 | ok|
-| 05 | Centimeters to Milimeters| Kilometers = 1 | 1000000 | 1000000 |ok |
+| 01 | Centimeters to Feet | Centimeters  = 100000 | 3280.84|3280.84  | ok|
+| 02 | Centimeters to Miles | Centimeters  = 100000  | 0.62 | 0.62 |ok |
+| 03 | Centimeters to Metres | Centimeters  = 100000 |1000 | 1000 | ok|
+| 04 |  Centimeters to Kilometers | Centimeters = 100000 | 1.00 | 1.00 | ok|
+| 05 | Centimeters to Milimeters| Centimeters = 100000 | 1000000 | 1000000 |ok |
+| 06| Feet to Centimeters| feet = 1 | 30.48 | 30.48 | ok|
+| 07 |Miles to Centimeters| Miles = 1 | 160935.00 | 160935.00 | ok|
+| 08 |Metres to Centimeters| Metres = 1 | 100 | 100 |ok |
+| 09 |Kilometers to Centimeters| Centimeters = 1 | 100000 | 100000 | ok|
+| 10 |Milimeters to Centimeters| Milimeters = 100 | 10.00 | 10.00 |ok |
 
-| 06| Feet to Centimeters| feet = 100 | 0.03 | 0.03 | ok|
-| 07 |Miles to Centimeters| Miles = 100 | 160.93 | 160.94 | ok|
-| 08 |Metres to Centimeters| Metres = 100 | 0.10 | 0.10 |ok |
-| 09 |Centimeters to Centimeters| Centimeters = 1000 | 0.01 |0.01  | ok|
-| 10 |Milimeters to Centimeters| Milimeters = 10000 | 0.01 | 0.01 |ok |
+### Valid Black Box For Milimeters
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Milimeters to Feet | Milimeters  = 10000 | 32.80| 32.80  | ok|
+| 02 | Milimeters to Miles | Milimeters  = 100000  | 0.06 | 0.06 |ok |
+| 03 | Milimeters to Metres | Milimeters  = 10000 | 10.00 | 10.00 | ok|
+| 04 |  Milimeters to Kilometers | Milimeters  = 10000 | 0.01 | 0.01 | ok|
+| 05 | Milimeters to Centimeters| Milimeters  = 10000 | 10000.00 | 10000.00 |ok |
+| 06| Feet to Centimeters| feet = 1 | 30.48 | 30.48 | ok|
+| 07 |Miles to Centimeters| Miles = 1 | 160935.00 | 160935.00 | ok|
+| 08 |Metres to Centimeters| Metres = 2 | 1200.00 | 1200.00 |ok |
+| 09 |Kilometers to Centimeters| Kilometers = 0.002 | 200.00 | 200.00 | ok|
+| 10 |Milimeters to Centimeters| Milimeters = 100 | 10.00 | 10.00 |ok |
 
 
 
@@ -146,13 +159,16 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | Kilometers = 32.00m | Error Message & repeat| Error Message & repeat  | ok|
+| 02 | Invalid distance | Kilometers = -432 | Error Message & repeat | Error Message & repeat |ok |
+| 02 | Invalid distance | Kilometers = ???32 | Error Message & repeat | Error Message & repeat |ok |
+| 03 | Invalid unit choice | choice = 543 | Error Message & & repeat | Error Message & & repeat | ok |
+| 04 | Invalid unit choice | choice = ???| Error Message & & repeat | Error Message & & repeat | ok |
+| 05 | Invalid unit choice | choice = a| Error Message & & repeat | Error Message & & repeat | ok |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. Add more distance units to make it more useful.
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
