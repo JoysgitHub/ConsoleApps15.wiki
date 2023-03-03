@@ -68,19 +68,48 @@ For the advanced features there should be 6 unit tests and the screen shot below
 *This screen shot needs replacing by the students own unit testing*
 
 
-### Valid Black Box For Kilometers
+### Valid Black Box For Feet
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Kilometers to Feet | Kilometers = 1 | 3280.83|3280.83  | ok|
-| 02 | Kilometers to Miles | Kilometers = 1  | 0.62 | 0.62 |ok |
-| 03 | Kilometers to Metres | Kilometers = 1 |1000 | 1000 | ok|
-| 04 | Kilometers to Centimeters| Kilometers = 1 | 100000 | 100000 | ok|
-| 05 | Kilometers to Milimeters| Kilometers = 1 | 1000000 | 1000000 |ok |
-| 06| Feet to Kilometers | feet = 100 | 0.03 | 0.03 | ok|
-| 07 |Miles to Kilometers  | Miles = 100 | 160.93 | 160.94 | ok|
-| 08 |Metres to Kilometers  | Metres = 100 | 0.10 | 0.10 |ok |
-| 09 |Centimeters to Kilometers | Centimeters = 1000 | 0.01 |0.01  | ok|
-| 10 |Milimeters to Kilometers | Milimeters = 10000 | 0.01 |  |ok |
+| 01 | Feet to Kilometers | Feet = 1000 | 0.30|0.30  | ok|
+| 02 | Feet to Miles | Feet = 1000  | 0.19 | 0.19 |ok |
+| 03 | Feet to Metres | Feet = 1000 |304.80 | 304.80 | ok|
+| 04 | Feet to Centimeters| Feet = 1000 | 30480.00 | 30480.00 | ok|
+| 05 | Feet to Milimeters| Feet = 1000 | 304800.00 | 304800.00 |ok |
+| 06| Kilometers to Feet | Kilometers = 100 | 328083.99 | 328083.99 | ok|
+| 07 |Miles to Feet | Miles = 1 | 5280.00 | 5280.00 | ok|
+| 08 |Metres to Feet | Metres = 1000 | 3280.84 | 3280.84 |ok |
+| 09 |Centimeters to Feet | Centimeters = 1000 | 32.80 |32.80  | ok|
+| 10 |Milimeters to Feet | Milimeters = 1000 | 3.28 |3.28  |ok |
+
+### Valid Black Box For Meters
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Metres to Kilometers | Metres = 1000 | 1.00|1.00  | ok|
+| 02 | Metres to Miles | Metres = 1000  | 1000 | 1000 |ok |
+| 03 | Metres to Feet | Metres = 1000 |3280.84 | 3280.84 | ok|
+| 04 | Metres to Centimeters| Metres = 1000 | 100000.00 | 100000.00 | ok|
+| 05 | Metres to Milimeters| Metres = 1000 | 1000000.00 | 1000000.00 |ok |
+| 06| Kilometers to Metres | Kilometers = 100 | 100000.00 | 100000.00 | ok|
+| 07 |Miles to Metres | Miles = 1 | 1609.35 | 1609.35 | ok|
+| 08 |Feet to Metres | Feet = 1 | 0.30 | 0.30 |ok |
+| 09 |Centimeters to Metres | Centimeters = 1000 | 10.00 | 10.00  | ok|
+| 10 |Milimeters to Metres | Milimeters = 1000 | 1.00 |  1.00  |ok |
+
+### Valid Black Box For Miles
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Kilometers | Metres = 1000 | 1609.35 |1609.35  | ok|
+| 02 | Miles to Metres | Metres = 1000  | 1609344.00 | 1609344.00 |ok |
+| 03 | Miles to Feet | Miles = 1000 |5280000.00 | 5280000.00 | ok|
+| 04 | Miles to Centimeters| Metres = 1 | 160935.00 | 160935.00 | ok|
+| 05 | Miles to Milimeters| Metres = 1 | 1609350.00 |1609350.00 |ok |
+| 06| Kilometers to Miles | Kilometers = 1 | 0.62 | 0.62 | ok|
+| 07 |Metres to Miles | Metres = 1000 |0.62 | 0.62 | ok|
+| 08 |Feet to Miles | Feet = 100 | 0.02 | 0.02 |ok |
+| 09 |Centimeters to Miles | Centimeters = 10000 | 0.06 | 0.06  | ok|
+| 10 |Milimeters to Miles | Milimeters = 100000 |  0.06 |   0.06  |ok |
+
 
 ### Valid Black Box For Kilometers
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -95,6 +124,21 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 08 |Metres to Kilometers  | Metres = 100 | 0.10 | 0.10 |ok |
 | 09 |Centimeters to Kilometers | Centimeters = 1000 | 0.01 |0.01  | ok|
 | 10 |Milimeters to Kilometers | Milimeters = 10000 | 0.01 | 0.01 |ok |
+
+### Valid Black Box For Centimeters
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Centimeters to Feet | Kilometers = 1 | 3280.83|3280.83  | ok|
+| 02 | Centimeters to Miles | Kilometers = 1  | 0.62 | 0.62 |ok |
+| 03 | Centimeters to Metres | Kilometers = 1 |1000 | 1000 | ok|
+| 04 |  Centimeters to Centimeters| Kilometers = 1 | 100000 | 100000 | ok|
+| 05 | Centimeters to Milimeters| Kilometers = 1 | 1000000 | 1000000 |ok |
+
+| 06| Feet to Centimeters| feet = 100 | 0.03 | 0.03 | ok|
+| 07 |Miles to Centimeters| Miles = 100 | 160.93 | 160.94 | ok|
+| 08 |Metres to Centimeters| Metres = 100 | 0.10 | 0.10 |ok |
+| 09 |Centimeters to Centimeters| Centimeters = 1000 | 0.01 |0.01  | ok|
+| 10 |Milimeters to Centimeters| Milimeters = 10000 | 0.01 | 0.01 |ok |
 
 
 
