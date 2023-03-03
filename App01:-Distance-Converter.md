@@ -77,6 +77,23 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
+### Valid Black Box For Kilometers
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Kilometers to Feet | miles = 2.0 | 10560 |  | |
+| 02 | Kilometers to Miles | feet = 10560 | 2.0 |  | |
+| 03 | Kilometers to Metres | metres = 2.0 | 3218.69 |  | |
+| 04 | Kilometers to Centimeters| metres = 3218.69 | 2.0 |  | |
+| 05 | Kilometers to Milimeters| metres = 2.0 | 6.56168 |  | |
+| 06| Feet to Kilometers | miles = 2.0 | 10560 |  | |
+| 07 |Miles to Kilometers  | feet = 10560 | 2.0 |  | |
+| 08 |Metres to Kilometers  | metres = 2.0 | 3218.69 |  | |
+| 09 |Centimeters to Kilometers | metres = 3218.69 | 2.0 |  | |
+| 10 |Milimeters to Kilometers | metres = 2.0 | 6.56168 |  | |
+
+
+
+
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
