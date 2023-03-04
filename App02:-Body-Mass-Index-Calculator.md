@@ -24,6 +24,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class II | 35.0 - 39.9 |
 | Obese Class III | >= 40.0 |
 
+7.Childrens BMI in Percentile
+| Condition | BMI kg/m<sup>2</sup> |
+| ----- | ------- |
+| Underweight | 1st to 4th |
+| Normal      | 5th to 84th |
+| Overweight  | 85th to 94th  |
+| Obese  | 95th to 100th  |
+
+
 ## Advanced Features (75%)
 4. Allows users a choice of imperial units or metric units        
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
