@@ -107,8 +107,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 11 | Obese3 min | height = 5'0", weight = 205lb | BMI = 40 | 40.03 | OK |
 | 12 | Obese3 max | height = 5'0", weight = 215 | BMI = 42 | 41.98 | OK |
 
-###Child BMI Test
-
+### Child BMI Testing
 ### Black Box tests for Metric Unit (height:Cm, Weight:Kg)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
