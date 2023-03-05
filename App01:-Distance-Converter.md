@@ -41,6 +41,8 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/classDiagramDistanceConverter.png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
+![Activity Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/DistanceCOnverterClassDiagram.PNG)
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
