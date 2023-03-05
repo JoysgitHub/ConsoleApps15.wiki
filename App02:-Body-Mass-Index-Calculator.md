@@ -75,41 +75,41 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box tests for Metric Unit (height:Cm, Weight:Kg)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 162.5, weight = 45.5 | BMI = 17 | 17  | OK |
-| 02 | Underweight max | height = 162.5, weight = 47.1 | BMI = 18 | 18 | OK |
+| 01 | Underweight min | height = 193, weight = 45.5 | BMI = 12 |  12.22  | OK |
+| 02 | Underweight max | height = 182.8, weight = 61.4 | BMI = 18 |  18.37 | OK |
 | 03 | Healthy min | height = 154.9, weight = 45.5  | BMI = 18 | 18  | OK |
-| 04 | Healthy max | height = 154.9, weight = 59.1 | BMI = 24 | 24 | OK |
-| 05 | Overweight min | height = 157.4, weight = 63.6  | BMI = 25  | 25  | OK |
-| 06 | Overweight max | height = 157.4, weight = 72.7 | BMI = 29  | 29 | OK |
-| 05 | Obese1 min | height = 152.4, weight = 70.5  | BMI = 30  | 30  | OK |
-| 06 | Obese1 max | height = 152.4, weight = 79.5 | BMI = 34  | 34 | OK |
-| 09 | Obese2 min | height = 154.9, weight = 84.1 | BMI = 35 | 35  | OK |
-| 10 | Obese2 max | height = 154.9, weight = 95.5 | BMI = 39  | 39 | OK |
-| 11 | Obese3 min | height = 152.4, weight = 93.2 | BMI = 40 | 40 | OK |
-| 12 | Obese3 max | height = 152.4, weight = 97.7 | BMI = 42 | 42 | OK | 
+| 04 | Healthy max | height = 162, weight = 65 | BMI = 24 | 24.8 | OK |
+| 05 | Overweight min | height = 154, weight = 63  | BMI = 25  | 25  | OK |
+| 06 | Overweight max | height = 167.6, weight = 81.8| BMI = 29  | 29 | OK |
+| 05 | Obese1 min | height =152.4, weight = 70.5  | BMI = 30  |  30.35 | OK |
+| 06 | Obese1 max | height = 152.4, weight = 79.5 | BMI = 34  |  33.92 | OK |
+| 09 | Obese2 min | height = 152.4, weight = 81.8 | BMI = 35 |  35.22  | OK |
+| 10 | Obese2 max | height = 182.8, weight = 95.5 | BMI = 39  | 39 | OK |
+| 11 | Obese3 min | height = 152.8, weight = 95.2 | BMI = 41 | 41 | OK |
+| 12 | Obese3 max | height = 182.8, weight = 97.7 | BMI = 42 | 42 | OK | 
 
-### Black Box tests for Imperial Unit (height:feet;inches, Weight:stones;pounds)
+### Black Box tests for Imperial Unit (height:feet;inches, Weight:pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 5'4", weight = 7 stone and 2.31 lb | BMI = 17 | 17  | OK |
-| 02 | Underweight max | height = 5'4", weight = 7 stone and 7 lb | BMI = 18 | 18 | OK |
-| 03 | Healthy min | height = 5'1", weight = 7 stone and 2.31 lb  | BMI = 18 | 18  | OK |
-| 04 | Healthy max | height = 5'1", weight = 9 stone and 4.29 lb | BMI = 24 | 24 | OK |
-| 05 | Overweight min | height = 5'2", weight = 10 stone and 0.21 lb  | BMI = 25  | 25  | OK |
-| 06 | Overweight max | height = 5'2", weight = 11 stone and 6.28 lb | BMI = 29  | 29 | OK |
-| 05 | Obese1 min | height = 5'0", weight = 11 stone and 1.43 lb  | BMI = 30  | 30  | OK |
-| 06 | Obese1 max | height = 5'0", weight = 12 stone and 7.27 lb | BMI = 34  | 34 | OK |
-| 09 | Obese2 min | height = 5'1", weight = 13 stone and 3.41 lb | BMI = 35 | 35  | OK |
-| 10 | Obese2 max | height = 5'1", weight = 15 stone and 0.54 lb | BMI = 39  | 39 | OK |
-| 11 | Obese3 min | height = 5'0", weight = 14 stone and 9.47 lb | BMI = 40 | 40 | OK |
-| 12 | Obese3 max | height = 5'0", weight = 15 stone and 5.39 lb | BMI = 42 | 42 | OK |
+| 01 | Underweight min | height = 6'4", weight = 100 lbs | BMI = 12 |  12.17  | OK |
+| 02 | Underweight max | height = 6'4", weight = 150 lbs | BMI = 18 |  18.26 | OK |
+| 03 | Healthy min | height = 6'3", weight = 150 lbs  | BMI = 18 | 18.75  | OK |
+| 04 | Healthy max | height = 5'0", weight = 125 lbs | BMI = 24 | 24.41 | OK |
+| 05 | Overweight min | height = 5'0", weight =  155 lbs  | BMI = 25  |25  | OK |
+| 06 | Overweight max | height = 5'0", weight = 150 | BMI = 29  | 29.29 | OK |
+| 05 | Obese1 min | height = 5'0", weight =  155  | BMI = 30  | 30.27  | OK |
+| 06 | Obese1 max | height = 5'0", weight =  175 lb | BMI = 34  |  34.17 | OK |
+| 09 | Obese2 min | height = 5'1", weight =  180 lb | BMI = 35 |  35.15  | OK |
+| 10 | Obese2 max | height = 5'1", weight =  200 lb | BMI = 39  | 39.06 | OK |
+| 11 | Obese3 min | height = 5'0", weight = 205lb | BMI = 40 | 40.03 | OK |
+| 12 | Obese3 max | height = 5'0", weight = 215 | BMI = 42 | 41.98 | OK |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. Add more BMI variaibles like Ethnicity, age and how active the user. This will increase the accuracy of the program.
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
