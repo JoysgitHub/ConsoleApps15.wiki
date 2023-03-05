@@ -84,12 +84,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 04 | Healthy max | height = 162, weight = 65 | BMI = 24 | 24.8 | OK |
 | 05 | Overweight min | height = 154, weight = 63  | BMI = 25  | 25  | OK |
 | 06 | Overweight max | height = 167.6, weight = 81.8| BMI = 29  | 29 | OK |
-| 05 | Obese1 min | height =152.4, weight = 70.5  | BMI = 30  |  30.35 | OK |
-| 06 | Obese1 max | height = 152.4, weight = 79.5 | BMI = 34  |  33.92 | OK |
-| 09 | Obese2 min | height = 152.4, weight = 81.8 | BMI = 35 |  35.22  | OK |
-| 10 | Obese2 max | height = 182.8, weight = 95.5 | BMI = 39  | 39 | OK |
-| 11 | Obese3 min | height = 152.8, weight = 95.2 | BMI = 41 | 41 | OK |
-| 12 | Obese3 max | height = 182.8, weight = 97.7 | BMI = 42 | 42 | OK | 
+| 05 | Obese I min | height =152.4, weight = 70.5  | BMI = 30  |  30.35 | OK |
+| 06 | Obese I max | height = 152.4, weight = 79.5 | BMI = 34  |  33.92 | OK |
+| 09 | Obese II min | height = 152.4, weight = 81.8 | BMI = 35 |  35.22  | OK |
+| 10 | Obese II max | height = 182.8, weight = 95.5 | BMI = 39  | 39 | OK |
+| 11 | Obese III min | height = 152.8, weight = 95.2 | BMI = 41 | 41 | OK |
+| 12 | Obese3 III| height = 182.8, weight = 97.7 | BMI = 42 | 42 | OK | 
 
 ### Black Box tests for Imperial Unit (height:feet;inches, Weight:pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -100,12 +100,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 04 | Healthy max | height = 5'0", weight = 125 lbs | BMI = 24 | 24.41 | OK |
 | 05 | Overweight min | height = 5'0", weight =  155 lbs  | BMI = 25  |25  | OK |
 | 06 | Overweight max | height = 5'0", weight = 150 | BMI = 29  | 29.29 | OK |
-| 05 | Obese1 min | height = 5'0", weight =  155  | BMI = 30  | 30.27  | OK |
-| 06 | Obese1 max | height = 5'0", weight =  175 lb | BMI = 34  |  34.17 | OK |
-| 09 | Obese2 min | height = 5'1", weight =  180 lb | BMI = 35 |  35.15  | OK |
-| 10 | Obese2 max | height = 5'1", weight =  200 lb | BMI = 39  | 39.06 | OK |
-| 11 | Obese3 min | height = 5'0", weight = 205lb | BMI = 40 | 40.03 | OK |
-| 12 | Obese3 max | height = 5'0", weight = 215 | BMI = 42 | 41.98 | OK |
+| 05 | Obese I min | height = 5'0", weight =  155  | BMI = 30  | 30.27  | OK |
+| 06 | Obese I max | height = 5'0", weight =  175 lb | BMI = 34  |  34.17 | OK |
+| 09 | Obese II min | height = 5'1", weight =  180 lb | BMI = 35 |  35.15  | OK |
+| 10 | Obese II max | height = 5'1", weight =  200 lb | BMI = 39  | 39.06 | OK |
+| 11 | Obese III min | height = 5'0", weight = 205lb | BMI = 40 | 40.03 | OK |
+| 12 | Obese III max | height = 5'0", weight = 215 | BMI = 42 | 41.98 | OK |
 
 ### Child BMI Testing
 ### Black Box tests for Metric Unit (height:Cm, Weight:Kg)
