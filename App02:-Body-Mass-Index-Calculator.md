@@ -107,6 +107,25 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 11 | Obese3 min | height = 5'0", weight = 205lb | BMI = 40 | 40.03 | OK |
 | 12 | Obese3 max | height = 5'0", weight = 215 | BMI = 42 | 41.98 | OK |
 
+##Child BMI Test
+
+### Black Box tests for Metric Unit (height:Cm, Weight:Kg)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight | Age = 12, height = 150, weight = 20 |  Percentile=1-4th |  1-4th  | OK |
+| 02 | Healthy | Age = 12 height = 150, weight = 35  | Percentile=5th | 5th  | OK |
+| 03 | Overweight  | Age = 12 height =  150, weight =  60  | Percentile=85th|  85th  | OK |
+| 04 | Obese |Age = 12 height =150.4, weight = 70.5  | Percentile=95th  |  95th | OK |
+
+### Black Box tests for Metric Unit (height:feet;inches, Weight:pounds)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight | Age = 12, height = 4'11", weight = 97.00 |  Percentile=1-4th |  1-4th  | OK |
+| 02 | Healthy | Age = 12 height = 4'11", weight = 169.75 | Percentile=5th | 5th  | OK |
+| 03 | Overweight  | Age = 12 height =  4'11", weight =  132.27  | Percentile=85th|  85th  | OK |
+| 04 | Obese |Age = 12 height =4'11", weight = 154.32  | Percentile=95th  |  95th | OK |
+
+
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
