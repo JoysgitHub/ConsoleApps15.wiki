@@ -61,14 +61,6 @@ If choices of distance units are 1 to 6 then entering 7 leads to an error messag
 Screen shots showing that the outstanding features are working.<br>
 ![Screen Shot](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/distanceConverterOutstanding.PNG)
 
-## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
-
 
 ### Valid Black Box For Feet
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -154,9 +146,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 08 |Metres to Centimeters| Metres = 2 | 1200.00 | 1200.00 |ok |
 | 09 |Kilometers to Centimeters| Kilometers = 0.002 | 200.00 | 200.00 | ok|
 | 10 |Milimeters to Centimeters| Milimeters = 100 | 10.00 | 10.00 |ok |
-
-
-
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
