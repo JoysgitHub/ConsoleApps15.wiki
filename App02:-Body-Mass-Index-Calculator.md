@@ -134,10 +134,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 04 | Invalid unit choice | choice = ???| Error Message & & repeat | Error Message & & repeat | ok |
 | 05 | Invalid unit choice | choice = k| Error Message & & repeat | Error Message & & repeat | ok |
 
-
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-
 ## Evaluation
 1. Add more BMI variaibles like Ethnicity, age, gender and how active the user is. This will increase the accuracy of the program.
 2. Add a graphical user intergace to increase the usability of the application.
