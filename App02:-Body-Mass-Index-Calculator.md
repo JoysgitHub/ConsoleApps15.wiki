@@ -57,7 +57,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Class Diagram (10 Marks)
 ![Imperial BMI Units](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMIClassDiagram.PNG)
 
-*The student should add a full class diagram here*
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -66,9 +66,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
 
 ![BMI Calculator](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMIValid.PNG)    
+###Child BMI Calculator
+![BMI Calculator](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMIChildValid.PNG)    
 
 ### BMI Chart Used
 
