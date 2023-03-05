@@ -124,14 +124,23 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 03 | Overweight  | Age = 12 height =  4'11", weight =  132.27  | Percentile=85th|  85th  | OK |
 | 04 | Obese |Age = 12 height =4'11", weight = 154.32  | Percentile=95th  |  95th | OK |
 
+### Invalid Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid Weight | Kg = 75.00kg | Error Message & repeat| Error Message & repeat  | ok|
+| 02 | Invalid Height| Cm = -54 | Error Message & repeat | Error Message & repeat |ok |
+| 02 | Invalid Weight| Lbs = ??? | Error Message & repeat | Error Message & repeat |ok |
+| 03 | Invalid unit choice | choice = 4 | Error Message & & repeat | Error Message & & repeat | ok |
+| 04 | Invalid unit choice | choice = ???| Error Message & & repeat | Error Message & & repeat | ok |
+| 05 | Invalid unit choice | choice = k| Error Message & & repeat | Error Message & & repeat | ok |
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Add more BMI variaibles like Ethnicity, age and how active the user. This will increase the accuracy of the program.
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add more BMI variaibles like Ethnicity, age, gender and how active the user is. This will increase the accuracy of the program.
+2. Add a graphical user intergace to increase the usability of the application.
+3. Give the user option to calculate another BMI using loops.
+4. Add more units of measurements for the weight and height. This increase the usefulness of the program for everyone.
+5. Allow the user to return to the main menu after exiting the BMI calculator.
