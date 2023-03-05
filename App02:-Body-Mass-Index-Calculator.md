@@ -71,7 +71,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ###Child BMI Calculator
 ![BMI Calculator](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMIChildValid.PNG)    
 
-### BMI Chart Used
+### BMI Chart Used<br>
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
