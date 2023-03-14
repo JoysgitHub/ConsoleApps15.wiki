@@ -56,9 +56,9 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation
 
-1.One way to improve this app is to add a graphical user interface, this will make the app more user friendly.
-2.Adding a SQL database on the backend will increase scalability and make the database of students non-volatile.
-3.Allow the user to remove a student permanently from the database. This can aid in data correction and make the database more flexible.
-4.Add features that allow the user to visualise the data e.g. pie charts, flow charts. This will increase the efficiency of data consumption.
-5.Add more variables like unique student ID, surnames, Middle names and ages. This will stop duplication errors and help with scalability.
+1. One way to improve this app is to add a graphical user interface, this will make the app more user friendly.
+2. Adding a SQL database on the backend will increase scalability and make the database of students non-volatile.
+3. Allow the user to remove a student permanently from the database. This can aid in data correction and make the database more flexible.
+4. Add features that allow the user to visualise the data e.g. pie charts, flow charts. This will increase the efficiency of data consumption.
+5. Add more variables like unique student ID, surnames, Middle names and ages. This will stop duplication errors and help with scalability.
 
