@@ -25,18 +25,34 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/UMLApp3.png)
 ### UML: Class Diagram 
-*to be inserted by the student*
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/ClassDiagramApp3.PNG)
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
+## Add New Student<br>
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/AddStudentApp3.PNG)
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+## Add Student Mark<br>
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/AddStudentMark.PNG)
+
+## Output Student Mark<br>
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/OutputStudentGrade.PNG)
+
+
+## Output Stats<br>
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/OutputStats.PNG)
+
+
+
+## Output Grade Profile<br>
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/OutputGradeProfile.PNG)
+
+
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+![App03](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/testsUnit.PNG)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
