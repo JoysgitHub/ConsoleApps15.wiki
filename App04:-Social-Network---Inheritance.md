@@ -93,7 +93,7 @@ Main Menu <br>
 1. One way to improve this app is to add a Graphical User Interface or Web Version, this will increase the usabilty of the application.
 2. Add a permanent SQL database, this will allow the users to come back to their posts.
 3. Add Features like messaging that will allow users to communicate, this will increase it functionality.
-4. Allow users to create accounts and login 
-5. Improvement, Extension or limitation
+4. Allow users to create accounts and login, this will seperate user access and increase security.
+5. Allow users to attach real Image files with .jpg, .JPEG, .PNG, .PNG extensions instead of just text.
 
 
