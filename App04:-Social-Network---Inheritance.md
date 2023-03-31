@@ -76,19 +76,24 @@ Main Menu <br>
 
 
 
-
-
 ### Black Box Testing
 
-
+|   | Test              | Data          | Expected                                | Actual                                 | Comments |
+|---|-------------------|---------------|-----------------------------------------|----------------------------------------|----------|
+| 1 | Remove Post       | PostID=435    | ERROR: Number must be between 1 and MAX | ERROR: Number must be between 1 and 3  | ok       |
+| 2 | Display By Author | Author=RANDOM | RETURN TO MAIN MENU                     | RETURNED TO MAIN MENU                  | ok       |
+| 3 | Add Comment       | PostID=65342  | ERROR: Number must be between 1 and MAX | ERROR: Number must be between 1 and 3  | ok       |
+| 4 | Like              | ToLike=5      | ERROR: Number must be between 1 and 2   | ERROR: Number must be between 1 and 2  | ok       |
+| 5 | Dislike           | ToDislike=?   | ERROR: Invalid Number                   | ERROR:INVALID NUMBER!                  | ok       |
+| 6 | Main Menu         | Choice=9      | ERROR: Number must be between 1 and 8   | ERROR: Number must be between 1 and 8  | ok       |
 
 
 ## Evaluation 
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
+
+1. One way to improve this app is to add a Graphical User Interface or Web Version, this will increase the usabilty of the application.
+2. Add a permanent SQL database, this will allow the users to come back to their posts.
+3. Add Features like messaging that will allow users to communicate, this will increase it functionality.
+4. Allow users to create accounts and login 
 5. Improvement, Extension or limitation
 
 
