@@ -26,16 +26,62 @@ The user can:-
 9. Web Version or Web Front End
 10. Save posts in a database
 ## Design
-### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
-### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
-## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
+### UML: Use Case Diagram <br>
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SocialNetworkUMLDiagram.PNG)
+
+### UML: Class Diagram <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SocialNetworkClassDiagram.PNG)
+
+# Testing 
+## App Features
+Main Menu <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNmainMenu.PNG)
+
+
+1. Post Message <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNPostMessage.PNG)
+
+2. Post Image <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNImageMessage.PNG)
+
+3. Remove Post <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNRemovePost.PNG)
+
+4. Display All <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNDisplayAllPost.PNG)
+
+5. Display By Author <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNDisplayByAuthor.PNG)
+
+6. Add Comment <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNCommentPost.PNG)
+
+7. Like Or DislikePosts <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNPostLike.PNG) 
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNPostDislike.PNG)
+
+8. Quit <br>
+
+![Class Diagram](https://github.com/JoysgitHub/ConsoleApps15/blob/master/ConsoleAppProject/Images/SNQuit.PNG)
+
+
+
+
+
 ### Black Box Testing
 *NONE*
-## Evaluation (10 Marks)
+
+
+## Evaluation 
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
